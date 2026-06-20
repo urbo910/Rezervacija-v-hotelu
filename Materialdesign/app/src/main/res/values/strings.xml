@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Material Me!</string>
+
+    <string-array name="sports_titles">
+        <item>Baseball</item>
+        <item>Badminton</item>
+        <item>Basketball</item>
+        <item>Bowling</item>
+        <item>Cycling</item>
+        <item>Golf</item>
+        <item>Running</item>
+        <item>Soccer</item>
+        <item>Swimming</item>
+        <item>Table Tennis</item>
+        <item>Tennis</item>
+    </string-array>
+
+    <string-array name="sports_info">
+        <item>Baseball is a bat-and-ball game played between two opposing teams who take turns batting and fielding.</item>
+        <item>Badminton is a racquet sport played using racquets to hit a shuttlecock across a net.</item>
+        <item>Basketball is a team sport in which two teams, most commonly of five players each, opposing one another on a rectangular court.</item>
+        <item>Bowling is a target sport and recreational activity in which a player rolls a ball toward pins.</item>
+        <item>Cycling, also called bicycling or biking, is the use of bicycles for transport, recreation, exercise or sport.</item>
+        <item>Golf is a club-and-ball sport in which players use various clubs to hit balls into a series of holes on a course in as few strokes as possible.</item>
+        <item>Running is a method of terrestrial locomotion allowing humans and other animals to move rapidly on foot.</item>
+        <item>Soccer is a team sport played with a spherical ball between two teams of 11 players.</item>
+        <item>Swimming is an individual or team racing sport that requires the use of one\'s entire body to move through water.</item>
+        <item>Table tennis, also known as ping-pong and whiff-whaff, is a sport in which two or four players hit a lightweight ball back and forth across a table using small rackets.</item>
+        <item>Tennis is a racket sport that can be played individually against a single opponent or between two teams of two players each.</item>
+    </string-array>
+
+    <string-array name="sports_images">
+        <item>@drawable/img_baseball</item>
+        <item>@drawable/img_badminton</item>
+        <item>@drawable/img_basketball</item>
+        <item>@drawable/img_bowling</item>
+        <item>@drawable/img_cycling</item>
+        <item>@drawable/img_golf</item>
+        <item>@drawable/img_running</item>
+        <item>@drawable/img_soccer</item>
+        <item>@drawable/img_swimming</item>
+        <item>@drawable/img_tabletennis</item>
+        <item>@drawable/img_tennis</item>
+    </string-array>
+
+    <string name="sport_detail_placeholder">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam interdum urna eget tempor tristique. Curabitur vel accumsan mi. Praesent eu nisl et magna feugiat scelerisque. Mauris elementum, ante id varius varius, turpis nisi pulvinar odio, a pharetra nisl est nec nisl.</string>
+</resources>
