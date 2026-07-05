@@ -10,15 +10,14 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
 
 /**
- * The SimpleAsyncTask app contains a button that launches an AsyncTask
- * which sleeps in the asynchronous thread for a random amount of time.
+ * Glavna aktivnost aplikacije SimpleAsyncTask.
  */
 public class MainActivity extends AppCompatActivity {
 
-    // Key for saving the state of the TextView
+    // Ključ za shranjevanje stanja besedila ob rotaciji
     private static final String TEXT_STATE = "currentText";
 
-    // The TextView where we will show results
+    // TextView za prikaz rezultatov
     private TextView mTextView;
 
     @Override
@@ -26,10 +25,10 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // Initialize mTextView
+        // Povežemo TextView iz XML datoteke
         mTextView = findViewById(R.id.textView1);
 
-        // Prisili modro barvo Action Bara, nastavi naslov in odstrani senco
+        // Nastavitev modre vrstice, naslova in odstranitev sence
         if (getSupportActionBar() != null) {
             getSupportActionBar().setBackgroundDrawable(new ColorDrawable(ContextCompat.getColor(this, R.color.colorPrimary)));
             getSupportActionBar().setTitle("SimpleAsyncTask");
@@ -37,34 +36,40 @@ public class MainActivity extends AppCompatActivity {
             getSupportActionBar().setElevation(0);
         }
 
-        // Nastavi modro barvo statusne vrstice (pri uri)
-        getWindow().setStatusBarColor(ContextCompat.getColor(this, R.color.colorPrimaryDark));
+        // Nastavitev barve statusne vrstice (tista na samem vrhu pri uri)
+        if (getWindow() != null) {
+            getWindow().setStatusBarColor(ContextCompat.getColor(this, R.color.colorPrimaryDark));
+        }
 
-        // Restore TextView if there is a savedInstanceState
-        if (savedInstanceState != null) {
+        // Obnovitev besedila, če je bilo shranjeno
+        if (savedInstanceState != null && mTextView != null) {
             mTextView.setText(savedInstanceState.getString(TEXT_STATE));
         }
     }
 
     /**
-     * Handles the onClick for the "Start Task" button. Launches the AsyncTask
-     * which performs work off of the UI thread.
+     * Metoda, ki se pokliče ob kliku na gumb "Start Task".
      *
-     * @param view The view (Button) that was clicked.
+     * @param view Gumb, ki je bil kliknjen.
      */
     public void startTask(View view) {
-        // Put a message in the text view
-        mTextView.setText(R.string.napping);
+        if (mTextView != null) {
+            // Izpis sporočila o spanju
+            mTextView.setText(R.string.napping);
 
-        // Start the AsyncTask.
-        // The AsyncTask has a callback that will update the textview.
-        new SimpleAsyncTask(mTextView).execute();
+            // Zagon opravila v ozadju
+            new SimpleAsyncTask(mTextView).execute();
+        }
     }
 
+    /**
+     * Shrani vsebino TextView, da se ohrani ob rotaciji zaslona.
+     */
     @Override
     protected void onSaveInstanceState(@NonNull Bundle outState) {
         super.onSaveInstanceState(outState);
-        // Save the state of the TextView
-        outState.putString(TEXT_STATE, mTextView.getText().toString());
+        if (mTextView != null) {
+            outState.putString(TEXT_STATE, mTextView.getText().toString());
+        }
     }
 }

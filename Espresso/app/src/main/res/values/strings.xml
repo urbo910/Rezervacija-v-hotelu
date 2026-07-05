@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Espresso</string>
+    <string name="editText_main_hint">Enter Message Here</string>
+    <string name="button_main_text">Send</string>
+    <string name="text_header_reply">Reply Received</string>
+    <string name="text_header">Message Received</string>
+    <string name="editText_second_hint">Enter Reply Here</string>
+    <string name="button_second_text">Reply</string>
+    <string name="editText_phone_hint">Enter phone number</string>
+    <string name="button_submit_text">Submit</string>
+
+    <string-array name="labels_array">
+        <item>Home</item>
+        <item>Work</item>
+        <item>Mobile</item>
+        <item>Other</item>
+    </string-array>
+</resources>
