@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_sort"
+        android:title="@string/sort_by"
+        app:showAsAction="never">
+        <menu>
+            <item android:id="@+id/sort_price_asc" android:title="@string/sort_price_asc" />
+            <item android:id="@+id/sort_price_desc" android:title="@string/sort_price_desc" />
+            <item android:id="@+id/sort_number" android:title="@string/sort_number_label" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/action_filter"
+        android:title="@string/filter_by_status"
+        app:showAsAction="never">
+        <menu>
+            <item android:id="@+id/filter_all" android:title="@string/filter_all" />
+            <item android:id="@+id/filter_available" android:title="@string/available" />
+            <item android:id="@+id/filter_reserved" android:title="@string/reserved" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/action_theme_toggle"
+        android:title="@string/theme_toggle"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_logout"
+        android:title="@string/logout"
+        app:showAsAction="never" />
+</menu>

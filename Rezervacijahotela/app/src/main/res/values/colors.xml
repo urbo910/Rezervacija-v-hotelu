@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Booking-style palette -->
+    <color name="booking_blue">#003580</color>
+    <color name="booking_light_blue">#006ce4</color>
+    <color name="booking_yellow">#febb02</color>
+
+    <color name="background_light">#F5F7FA</color>
+    <color name="surface_light">#FFFFFF</color>
+
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+
+    <color name="text_primary_light">#262626</color>
+    <color name="text_secondary_light">#6B6B6B</color>
+
+    <color name="text_primary_dark">#E1E1E1</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Status colors -->
+    <color name="status_available">#008009</color>
+    <color name="status_reserved">#D4111E</color>
+</resources>
